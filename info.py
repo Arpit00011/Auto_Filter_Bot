@@ -248,22 +248,22 @@ PREMIUM_STREAM_MODE = is_enabled(environ.get('PREMIUM_STREAM_MODE', "False"), Fa
 ON_HEROKU = 'DYNO' in environ
 APP_NAME = environ.get('APP_NAME', None) if ON_HEROKU else None
 PORT = int(environ.get("PORT", "8080"))
-BIND_ADDRESS = getenv('WEB_SERVER_BIND_ADDRESS', 'https://flaky-aili-filter-bot-456880b4.koyeb.app/')
+BIND_ADDRESS = getenv('WEB_SERVER_BIND_ADDRESS', 'https://extended-malory-appi00-8c7eba73.cloud.mistral.run/')
 
 FQDN = (
     environ.get('FQDN', BIND_ADDRESS)
-    if not ON_HEROKU or environ.get('FQDN')
+    if not ON_HEROKU or environ.get('https://extended-malory-appi00-8c7eba73.cloud.mistral.run/')
     else f"{APP_NAME}.herokuapp.com"
 )
-FQDN = re.sub(r'^https?://', '', str(FQDN)).rstrip('/')
+FQDN = re.sub(r'https://extended-malory-appi00-8c7eba73.cloud.mistral.run/', '', str(FQDN)).rstrip('/')
 NO_PORT = is_enabled(environ.get('NO_PORT'), False)
 HAS_SSL = is_enabled(getenv('HAS_SSL'), True)
 
 # Public URL construction
 if HAS_SSL:
-    URL = f"https://flaky-aili-filter-bot-456880b4.koyeb.app/"
+    URL = f"https://extended-malory-appi00-8c7eba73.cloud.mistral.run/"
 else:
-    URL = f"https://flaky-aili-filter-bot-456880b4.koyeb.app/" if NO_PORT else f"https://flaky-aili-filter-bot-456880b4.koyeb.app/"
+    URL = f"https://extended-malory-appi00-8c7eba73.cloud.mistral.run/" if NO_PORT else f"https://extended-malory-appi00-8c7eba73.cloud.mistral.run/"
 
 # Operational Performance Parameters
 WORKERS = int(environ.get('WORKERS', '4'))
