@@ -76,7 +76,7 @@ AUTH_USERS = (auth_users + ADMINS) if auth_users else []
 PREMIUM_USER = [int(user) if id_pattern.search(user) else user for user in environ.get('PREMIUM_USER', '').split()]
 
 # Social & Community Links
-GRP_LNK = environ.get('GRP_LNK', 'https://t.me/+B62171Jpa1QwZmRl')
+GRP_LNK = environ.get('GRP_LNK', 'https://t.me/+lwmT_ESNTLlkMTJl')
 OWNER_LNK = environ.get('OWNER_LNK', 'https://t.me/Arpitbotmovies')
 UPDATE_CHNL_LNK = environ.get('UPDATE_CHNL_LNK', 'https://t.me/+m2-CnUFU_5c1MDQ1')
 
