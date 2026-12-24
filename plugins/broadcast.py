@@ -61,12 +61,12 @@ async def broadcast_users(client, message):
             return "Error"
 
     async with lock:
-        for i in range(0, total_users, 10):
+        for i in range(0, total_users, 5):
             if temp.B_USERS_CANCEL:
                 temp.B_USERS_CANCEL = False
                 cancelled = True
                 break
-            batch = users[i:i + 10]
+            batch = users[i:i + 5]
             results = await asyncio.gather(*[send(user) for user in batch])
 
             for res in results:
